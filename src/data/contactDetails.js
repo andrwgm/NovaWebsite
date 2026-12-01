@@ -1,5 +1,4 @@
-// Contact details, opening hours and the crisis note. One source for the footer and the
-// /contact aside (ContactDetails.jsx), so the two can never disagree.
+// Shared contact copy for the footer and the /contact aside (ContactDetails.jsx).
 
 export const CONTACT_EMAIL = 'team@novaclinics.co.uk'
 export const CONTACT_HOURS = '9am to 5pm, Monday to Friday'
