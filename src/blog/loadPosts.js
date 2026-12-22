@@ -50,8 +50,7 @@ function buildPost(filePath, source) {
     slug,
     category,
     tags,
-    publishedAt:
-      stringifyYamlScalar(data.publishedAt || data.date) || new Date().toISOString().slice(0, 10),
+    publishedAt: stringifyYamlScalar(data.publishedAt || data.date),
     updatedAt: stringifyYamlScalar(data.updatedAt),
     author,
     coverImage,
